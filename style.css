@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color:black;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.card {
+    background-color:beige;
+    width: 40%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: brown;
+}
+
+button:disabled{
+    input:disabled{
+        opacity: 0.2;
+        cursor:not-allowed;
+    }
+}
+
+#msg{
+    font-size: 20px;
+
+}
+
+#hint{
+    font-size: 20px;
+}
+.correct{
+    color:green;
+}
+.wrong{
+    color:red;
+}
+
+.hidden{
+    display:none;
+
+}
+
+#gnum{
+    border-radius: 50px;
+}
+
+#gbtn {
+    border-radius: 50px;
+}
+
+#diff{
+    border-radius: 50px;
+}
+
+
+
+
+
+
+
+
+

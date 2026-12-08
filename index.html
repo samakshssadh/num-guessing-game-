@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="card">
+        <h1>GUESS THE NUM</h1>
+        <label for="diff">DIFFICULTY !!</label>
+        <select id="diff">
+            <option value="e">EASY >> 1-50 nums 10 attempts</option>
+            <option value="m" selected>MEDIUM >> 1-100 10 attempts</option>
+            <option value="h">HARD >> 1-1000 15 attempts</option>
+        </select>
+    <p id="int">I am thinking of a number between 1-100</p>
+    <input type="number" id="gnum" placeholder="whats your guess">
+    <button id="gbtn">GUESS????</button>
+    <p id="msg"></p>
+    <p id="hint"></p>
+    <p id="au">Attempts used: 0</p>
+    <p id="al">Attempts left: 10</p>
+    <p id="bs">Best score: -</p>
+    <p id="guesslist"></p>
+    <button id="retry" class="hidden">wanna play again ?</button>
+    </div>
+    <script src="script.js"></script> 
+</body>
+</html>
+
+
+
+
+
+
